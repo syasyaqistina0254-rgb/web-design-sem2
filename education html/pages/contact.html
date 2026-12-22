@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Contact - Student Profile</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
@@ -12,7 +12,7 @@
   <header>
     <h1>My Official Website</h1>
     <nav>
-      <a href="index.html">Home</a>
+      <a href="../index.html">Home</a>
       <a href="education.html">Education</a>
       <a href="contact.html" class="active">Contact</a>
     </nav>
@@ -23,12 +23,12 @@
     <h2>Contact Me</h2>
     <p>Please fill in the form below to send a message or inquiry.</p>
 
-    <form action="#" method="post">
-      <label for="Nur Syasya Qistina Binti Abdul Razak">Full Name:</label>
-      <input type="text" id="Nur Syasya Qistina Binti Abdul Razak" name="Nur Syasya Qistina Binti Abdul Razak" placeholder="Nur Syasya Qistina Binti Abdul Razak" required>
+    <form id="contactForm" action="#" method="post" novalidate>
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
 
-      <label for="18dit26f1053@student.ptss.edu.my">Email Address:</label>
-      <input type="email" id="18dit26f1053@student.ptss.edu.my" name="18dit26f1053@student.ptss.edu.my" placeholder="18dit26f1053@student.ptss.edu.my" required>
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required>
       <label for="phone">Phone Number:</label>
       <input type="tel" id="phone" name="phone" placeholder="017-4411730" required>
 
@@ -45,6 +45,9 @@
       <button type="submit" class="btn-submit">Send Message</button>
       <button type="reset" class="btn-reset">Clear Form</button>
     </form>
+
+    <!-- Confirmation or error message will appear here -->
+    <div id="formMessage" role="status"></div>
   </section>
 
   <!-- 3. DIRECT CONTACT INFORMATION -->
@@ -54,7 +57,7 @@
     <ul> 
       <li><strong>Location:</strong> Arau, Perlis, Malaysia</li>
       <li><strong>Student Email:</strong><a href="mailto:18dit26f1053@student.ptss.edu.my">18dit26f1053@student.ptss.edu.my</a></li>
-      <li><strong>GitHub Profile:</strong><a href=" https://syasyaqistina0254-rgb.github.io/web-design-sem2/" target="_blank"> https://syasyaqistina0254-rgb.github.io/web-design-sem2/</a></li>
+      <li><strong>GitHub Profile:</strong><a href="https://github.com/syasyaqistina0254-rgb/web-design-sem2" target="_blank">https://github.com/syasyaqistina0254-rgb/web-design-sem2</a></li>
     </ul>
     </section>
 
@@ -62,5 +65,8 @@
   <footer>
     <p>&copy; 2026 Nur Syasya Qistina Binti Abdul Razak. All Rights Reserved.</p>
   </footer>
+
+  <!-- Link to External JavaScript -->
+  <script src="../js/script.js"></script>
 </body>
 </html>
